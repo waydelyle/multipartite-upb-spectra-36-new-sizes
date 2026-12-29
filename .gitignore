@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.o
+*.out
+*.dSYM/
+.DS_Store
+verification/nogo_enumerate
+verification/clean_nogo_2223

@@ -1,0 +1,23 @@
+{
+  "title": "Thirty-Six New Multipartite Unextendible Product Basis Sizes, Complete Spectra for Eleven Systems, and Complex Nonexistence at 2x2x2x3 (k = 7)",
+  "upload_type": "dataset",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)"
+    }
+  ],
+  "description": "Exact integer witnesses, independent arbitrary-precision verifiers, and computer-assisted and analytic nonexistence certificates for multipartite Unextendible Product Bases (UPBs) in small multipartite Hilbert spaces. This archive settles 36 previously open UPB cardinalities across 12 multipartite systems (34 non-decomposable base integer witnesses plus 2 new Feng direct-sum corollaries), completing the full proper UPB cardinality spectra for 11 systems (3x3x3, 3x3x4, 3x3x5, 2x3x4, 2x3x5, 2x3x6, 2x4x4, 2x4x5, 2x4x6, 2x2x2x3, and 2x2x3x3) and narrowing 2x3x3x3 to {11, 13}. It also establishes complex-Hilbert-space nonexistence of a size-7 UPB in C^2 x C^2 x C^2 x C^3 via SAT relaxation and two independent exhaustive C++ enumerations over all 330,280,356 qubit-graph triples (0 survivors), together with a self-contained 6-step elementary proof that C^2 x C^2 x C^d admits no UPB of size d + 3 for even d >= 2.",
+  "keywords": [
+    "unextendible product basis",
+    "UPB",
+    "multipartite quantum systems",
+    "bound entanglement",
+    "cardinality spectrum",
+    "exact arithmetic",
+    "orthogonal representations",
+    "combinatorial nonexistence"
+  ],
+  "language": "eng"
+}

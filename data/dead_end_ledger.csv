@@ -1,0 +1,246 @@
+system,size_k,live_record_or_source,outcome
+2x2x4,7,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NONEXISTENCE: theorem d+3
+2x2x6,9,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NONEXISTENCE: theorem d+3
+2x3x4,9,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/base/upb_2x3x4_k9.json
+2x3x4,10,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/base/upb_2x3x4_k10.json
+2x3x4,11,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/base/upb_2x3x4_k11.json
+2x3x5,9,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/base/upb_2x3x5_k9.json
+2x3x5,10,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/base/upb_2x3x5_k10.json
+2x3x5,11,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/base/upb_2x3x5_k11.json
+2x3x6,11,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/base/upb_2x3x6_k11.json
+2x4x4,9,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/base/upb_2x4x4_k9.json
+2x4x4,10,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/base/upb_2x4x4_k10.json
+2x4x4,11,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/base/upb_2x4x4_k11.json
+2x4x4,13,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/base/upb_2x4x4_k13.json
+2x4x5,11,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/base/upb_2x4x5_k11.json
+2x4x5,12,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/base/upb_2x4x5_k12.json
+2x4x5,13,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/base/upb_2x4x5_k13.json
+2x4x5,15,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/derived/upb_2x4x5_k15.json
+2x4x6,11,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/base/upb_2x4x6_k11.json
+2x4x6,12,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/base/upb_2x4x6_k12.json
+2x4x6,13,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/base/upb_2x4x6_k13.json
+2x4x6,15,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/derived/upb_2x4x6_k15.json
+3x3x3,8,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/base/upb_3x3x3_k8.json
+3x3x3,9,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/base/upb_3x3x3_k9.json
+3x3x3,10,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/base/upb_3x3x3_k10.json
+3x3x4,9,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/base/upb_3x3x4_k9.json
+3x3x4,10,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/base/upb_3x3x4_k10.json
+3x3x4,11,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/base/upb_3x3x4_k11.json
+3x3x5,10,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/base/upb_3x3x5_k10.json
+3x3x5,11,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/base/upb_3x3x5_k11.json
+3x3x5,12,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/base/upb_3x3x5_k12.json
+2x2x2x3,7,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NONEXISTENCE: SAT 21 cubes + independent 330280356 case enumeration
+2x2x2x3,8,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/base/upb_2x2x2x3_k8.json
+2x2x2x3,9,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/base/upb_2x2x2x3_k9.json
+2x2x3x3,9,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/base/upb_2x2x3x3_k9.json
+2x2x3x3,10,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/base/upb_2x2x3x3_k10.json
+2x2x3x3,11,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/base/upb_2x2x3x3_k11.json
+2x3x3x3,9,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/base/upb_2x3x3x3_k9.json
+2x3x3x3,10,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/base/upb_2x3x3x3_k10.json
+2x3x3x3,11,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",OPEN: no witness found; search inconclusive
+2x3x3x3,12,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",NEW verified witness witnesses/base/upb_2x3x3x3_k12.json
+2x3x3x3,13,"absent from arXiv 2608.01438v1 Table 2, live Zenodo 23804141 provenance, and minimum formula 2609.05657v2",OPEN: no witness found; search inconclusive
+2x3x3,7,explicit states already in live Zenodo 23804141,"NOT NEW: rediscovered, withdrawn from claims"
+2x3x3,8,explicit states already in live Zenodo 23804141,"NOT NEW: rediscovered, withdrawn from claims"
+2x2x2x3,7,search log: 2x2x2x3_k7_B300_s1.txt,annealer: no witness (inconclusive)
+2x2x2x3,8,search log: 2x2x2x3_k8_B300_s1.txt,annealer: no witness (inconclusive)
+2x2x2x3,9,search log: 2x2x2x3_k9_B300_s1.txt,annealer: no witness (inconclusive)
+2x2x4,6,search log: 2x2x4_k6_B300_s1.txt,annealer: no witness (inconclusive)
+2x3x3,6,search log: 2x3x3_k6_B300_s1.txt,annealer: no witness (inconclusive)
+2x3x3,7,search log: 2x3x3_k7_B300_s1.txt,annealer: no witness (inconclusive)
+2x3x3,8,search log: 2x3x3_k8_B300_s1.txt,annealer: no witness (inconclusive)
+2x3x4,10,search log: 2x3x4_k10_B300_s1.txt,annealer: no witness (inconclusive)
+2x3x4,9,search log: 2x3x4_k9_B300_s1.txt,annealer: no witness (inconclusive)
+3x3,5,search log: 3x3_k5_B300_s1.txt,annealer: FOUND
+3x3x3,10,search log: 3x3x3_k10_B300_s1.txt,annealer: no witness (inconclusive)
+3x3x3,12,search log: 3x3x3_k12_B300_s1.txt,annealer: no witness (inconclusive)
+3x3x3,13,search log: 3x3x3_k13_B300_s1.txt,annealer: no witness (inconclusive)
+3x3x3,7,search log: 3x3x3_k7_B300_s1.txt,annealer: no witness (inconclusive)
+3x3x3,8,search log: 3x3x3_k8_B300_s1.txt,annealer: no witness (inconclusive)
+3x3x3,9,search log: 3x3x3_k9_B300_s1.txt,annealer: no witness (inconclusive)
+2x2x2x3,7,search log: calib_v1/2x2x2x3_k7_B300_s1.txt,annealer: no witness (inconclusive)
+2x2x2x3,8,search log: calib_v1/2x2x2x3_k8_B300_s1.txt,annealer: no witness (inconclusive)
+2x2x2x3,9,search log: calib_v1/2x2x2x3_k9_B300_s1.txt,annealer: no witness (inconclusive)
+2x2x4,6,search log: calib_v1/2x2x4_k6_B300_s1.txt,annealer: no witness (inconclusive)
+2x2x4,7,search log: calib_v1/2x2x4_k7_B300_s1.txt,annealer: no witness (inconclusive)
+2x2x6,9,search log: calib_v1/2x2x6_k9_B300_s1.txt,annealer: no witness (inconclusive)
+2x3x3,6,search log: calib_v1/2x3x3_k6_B300_s1.txt,annealer: no witness (inconclusive)
+2x3x3,7,search log: calib_v1/2x3x3_k7_B300_s1.txt,annealer: no witness (inconclusive)
+2x3x3,8,search log: calib_v1/2x3x3_k8_B300_s1.txt,annealer: no witness (inconclusive)
+2x3x4,10,search log: calib_v1/2x3x4_k10_B300_s1.txt,annealer: no witness (inconclusive)
+2x3x4,11,search log: calib_v1/2x3x4_k11_B300_s1.txt,annealer: no witness (inconclusive)
+2x3x4,8,search log: calib_v1/2x3x4_k8_B300_s1.txt,annealer: no witness (inconclusive)
+2x3x4,9,search log: calib_v1/2x3x4_k9_B300_s1.txt,annealer: no witness (inconclusive)
+2x3x5,10,search log: calib_v1/2x3x5_k10_B300_s1.txt,annealer: no witness (inconclusive)
+2x3x5,11,search log: calib_v1/2x3x5_k11_B300_s1.txt,annealer: no witness (inconclusive)
+2x3x5,9,search log: calib_v1/2x3x5_k9_B300_s1.txt,annealer: no witness (inconclusive)
+3x3,5,search log: calib_v1/3x3_k5_B300_s1.txt,annealer: FOUND
+3x3x3,10,search log: calib_v1/3x3x3_k10_B300_s1.txt,annealer: no witness (inconclusive)
+3x3x3,11,search log: calib_v1/3x3x3_k11_B300_s1.txt,annealer: no witness (inconclusive)
+3x3x3,12,search log: calib_v1/3x3x3_k12_B300_s1.txt,annealer: no witness (inconclusive)
+3x3x3,13,search log: calib_v1/3x3x3_k13_B300_s1.txt,annealer: no witness (inconclusive)
+3x3x3,7,search log: calib_v1/3x3x3_k7_B300_s1.txt,annealer: no witness (inconclusive)
+3x3x3,8,search log: calib_v1/3x3x3_k8_B300_s1.txt,annealer: no witness (inconclusive)
+3x3x3,9,search log: calib_v1/3x3x3_k9_B300_s1.txt,annealer: no witness (inconclusive)
+2x2x2,4,search log: graph_2x2x2_k4_s1.txt,graph search: FOUND
+2x2x2,5,search log: graph_2x2x2_k5_s41.txt,graph search: no witness (inconclusive)
+2x2x2x2,6,search log: graph_2x2x2x2_k6_s21.txt,graph search: FOUND
+2x2x2x2,7,search log: graph_2x2x2x2_k7_s1.txt,graph search: FOUND
+2x2x2x2,8,search log: graph_2x2x2x2_k8_s21.txt,graph search: FOUND
+2x2x2x2,9,search log: graph_2x2x2x2_k9_s21.txt,graph search: FOUND
+2x2x2x3,9,search log: graph_2x2x2x3_k9_s1.txt,graph search: FOUND
+2x2x2x3,9,search log: graph_2x2x2x3_k9_s2.txt,graph search: FOUND
+2x2x3,6,search log: graph_2x2x3_k6_s1.txt,graph search: FOUND
+2x2x3,6,search log: graph_2x2x3_k6_s41.txt,graph search: FOUND
+2x2x3,7,search log: graph_2x2x3_k7_s1.txt,graph search: FOUND
+2x2x3,8,search log: graph_2x2x3_k8_s1.txt,graph search: FOUND
+2x2x3x3,10,search log: graph_2x2x3x3_k10_s1.txt,graph search: no witness (inconclusive)
+2x2x3x3,10,search log: graph_2x2x3x3_k10_s11.txt,graph search: FOUND
+2x2x3x3,10,search log: graph_2x2x3x3_k10_s2.txt,graph search: no witness (inconclusive)
+2x2x3x3,11,search log: graph_2x2x3x3_k11_s1.txt,graph search: no witness (inconclusive)
+2x2x3x3,11,search log: graph_2x2x3x3_k11_s11.txt,graph search: no witness (inconclusive)
+2x2x3x3,11,search log: graph_2x2x3x3_k11_s21.txt,graph search: FOUND
+2x2x3x3,8,search log: graph_2x2x3x3_k8_s1.txt,graph search: FOUND
+2x2x3x3,9,search log: graph_2x2x3x3_k9_s1.txt,graph search: FOUND
+2x2x3x3,9,search log: graph_2x2x3x3_k9_s2.txt,graph search: FOUND
+2x2x4,7,search log: graph_2x2x4_k7_s1.txt,graph search: no witness (inconclusive)
+2x2x4,7,search log: graph_2x2x4_k7_s2.txt,graph search: no witness (inconclusive)
+2x2x4,7,search log: graph_2x2x4_k7_s41.txt,graph search: no witness (inconclusive)
+2x2x4,8,search log: graph_2x2x4_k8_s1.txt,graph search: FOUND
+2x2x5,8,search log: graph_2x2x5_k8_s1.txt,graph search: FOUND
+2x2x5,8,search log: graph_2x2x5_k8_s41.txt,graph search: FOUND
+2x2x6,9,search log: graph_2x2x6_k9_s1.txt,graph search: no witness (inconclusive)
+2x2x6,9,search log: graph_2x2x6_k9_s2.txt,graph search: no witness (inconclusive)
+2x2x6,9,search log: graph_2x2x6_k9_s41.txt,graph search: no witness (inconclusive)
+2x2x7,10,search log: graph_2x2x7_k10_s41.txt,graph search: FOUND
+2x3x3,7,search log: graph_2x3x3_k7_s1.txt,graph search: FOUND
+2x3x3,7,search log: graph_2x3x3_k7_s2.txt,graph search: FOUND
+2x3x3x3,10,search log: graph_2x3x3x3_k10_s1.txt,graph search: no witness (inconclusive)
+2x3x3x3,10,search log: graph_2x3x3x3_k10_s11.txt,graph search: no witness (inconclusive)
+2x3x3x3,10,search log: graph_2x3x3x3_k10_s21.txt,graph search: FOUND
+2x3x3x3,11,search log: graph_2x3x3x3_k11_s1.txt,graph search: no witness (inconclusive)
+2x3x3x3,11,search log: graph_2x3x3x3_k11_s11.txt,graph search: no witness (inconclusive)
+2x3x3x3,11,search log: graph_2x3x3x3_k11_s21.txt,graph search: no witness (inconclusive)
+2x3x3x3,11,search log: graph_2x3x3x3_k11_s31.txt,graph search: no witness (inconclusive)
+2x3x3x3,11,search log: graph_2x3x3x3_k11_s32.txt,graph search: no witness (inconclusive)
+2x3x3x3,11,search log: graph_2x3x3x3_k11_s33.txt,graph search: no witness (inconclusive)
+2x3x3x3,11,search log: graph_2x3x3x3_k11_s34.txt,graph search: no witness (inconclusive)
+2x3x3x3,11,search log: graph_2x3x3x3_k11_s51.txt,graph search: no witness (inconclusive)
+2x3x3x3,11,search log: graph_2x3x3x3_k11_s52.txt,graph search: no witness (inconclusive)
+2x3x3x3,11,search log: graph_2x3x3x3_k11_s53.txt,graph search: no witness (inconclusive)
+2x3x3x3,12,search log: graph_2x3x3x3_k12_s11.txt,graph search: no witness (inconclusive)
+2x3x3x3,12,search log: graph_2x3x3x3_k12_s21.txt,graph search: FOUND
+2x3x3x3,13,search log: graph_2x3x3x3_k13_s11.txt,graph search: no witness (inconclusive)
+2x3x3x3,13,search log: graph_2x3x3x3_k13_s21.txt,graph search: no witness (inconclusive)
+2x3x3x3,13,search log: graph_2x3x3x3_k13_s31.txt,graph search: no witness (inconclusive)
+2x3x3x3,13,search log: graph_2x3x3x3_k13_s32.txt,graph search: no witness (inconclusive)
+2x3x3x3,13,search log: graph_2x3x3x3_k13_s33.txt,graph search: no witness (inconclusive)
+2x3x3x3,13,search log: graph_2x3x3x3_k13_s34.txt,graph search: no witness (inconclusive)
+2x3x3x3,13,search log: graph_2x3x3x3_k13_s51.txt,graph search: no witness (inconclusive)
+2x3x3x3,13,search log: graph_2x3x3x3_k13_s52.txt,graph search: no witness (inconclusive)
+2x3x3x3,13,search log: graph_2x3x3x3_k13_s53.txt,graph search: no witness (inconclusive)
+2x3x3x3,8,search log: graph_2x3x3x3_k8_s1.txt,graph search: FOUND
+2x3x3x3,9,search log: graph_2x3x3x3_k9_s1.txt,graph search: no witness (inconclusive)
+2x3x3x3,9,search log: graph_2x3x3x3_k9_s11.txt,graph search: FOUND
+2x3x4,10,search log: graph_2x3x4_k10_s1.txt,graph search: FOUND
+2x3x4,10,search log: graph_2x3x4_k10_s2.txt,graph search: FOUND
+2x3x4,8,search log: graph_2x3x4_k8_s1.txt,graph search: FOUND
+2x3x4,8,search log: graph_2x3x4_k8_s2.txt,graph search: FOUND
+2x3x4,9,search log: graph_2x3x4_k9_s1.txt,graph search: FOUND
+2x3x4,9,search log: graph_2x3x4_k9_s2.txt,graph search: FOUND
+2x3x5,10,search log: graph_2x3x5_k10_s1.txt,graph search: FOUND
+2x3x5,10,search log: graph_2x3x5_k10_s2.txt,graph search: FOUND
+2x3x5,11,search log: graph_2x3x5_k11_s1.txt,graph search: FOUND
+2x3x5,11,search log: graph_2x3x5_k11_s2.txt,graph search: FOUND
+2x3x5,9,search log: graph_2x3x5_k9_s1.txt,graph search: FOUND
+2x3x5,9,search log: graph_2x3x5_k9_s2.txt,graph search: FOUND
+2x3x6,10,search log: graph_2x3x6_k10_s1.txt,graph search: FOUND
+2x3x6,11,search log: graph_2x3x6_k11_s1.txt,graph search: FOUND
+2x4x4,10,search log: graph_2x4x4_k10_s1.txt,graph search: FOUND
+2x4x4,11,search log: graph_2x4x4_k11_s1.txt,graph search: FOUND
+2x4x4,13,search log: graph_2x4x4_k13_s21.txt,graph search: FOUND
+2x4x4,15,search log: graph_2x4x4_k15_s21.txt,graph search: no witness (inconclusive)
+2x4x4,15,search log: graph_2x4x4_k15_s31.txt,graph search: no witness (inconclusive)
+2x4x4,15,search log: graph_2x4x4_k15_s32.txt,graph search: no witness (inconclusive)
+2x4x4,15,search log: graph_2x4x4_k15_s33.txt,graph search: FOUND
+2x4x4,15,search log: graph_2x4x4_k15_s34.txt,graph search: no witness (inconclusive)
+2x4x4,8,search log: graph_2x4x4_k8_s1.txt,graph search: FOUND
+2x4x4,9,search log: graph_2x4x4_k9_s1.txt,graph search: FOUND
+2x4x5,10,search log: graph_2x4x5_k10_s1.txt,graph search: FOUND
+2x4x5,11,search log: graph_2x4x5_k11_s1.txt,graph search: FOUND
+2x4x5,12,search log: graph_2x4x5_k12_s1.txt,graph search: no witness (inconclusive)
+2x4x5,12,search log: graph_2x4x5_k12_s11.txt,graph search: FOUND
+2x4x5,13,search log: graph_2x4x5_k13_s1.txt,graph search: FOUND
+2x4x6,10,search log: graph_2x4x6_k10_s1.txt,graph search: FOUND
+2x4x6,11,search log: graph_2x4x6_k11_s1.txt,graph search: FOUND
+2x4x6,12,search log: graph_2x4x6_k12_s1.txt,graph search: no witness (inconclusive)
+2x4x6,12,search log: graph_2x4x6_k12_s11.txt,graph search: FOUND
+2x4x6,13,search log: graph_2x4x6_k13_s1.txt,graph search: no witness (inconclusive)
+2x4x6,13,search log: graph_2x4x6_k13_s11.txt,graph search: no witness (inconclusive)
+2x4x6,13,search log: graph_2x4x6_k13_s21.txt,graph search: FOUND
+3x3x3,11,search log: graph_3x3x3_k11_s1.txt,graph search: FOUND
+3x3x4,10,search log: graph_3x3x4_k10_s1.txt,graph search: FOUND
+3x3x4,10,search log: graph_3x3x4_k10_s2.txt,graph search: FOUND
+3x3x4,11,search log: graph_3x3x4_k11_s1.txt,graph search: FOUND
+3x3x4,11,search log: graph_3x3x4_k11_s2.txt,graph search: no witness (inconclusive)
+3x3x4,9,search log: graph_3x3x4_k9_s1.txt,graph search: FOUND
+3x3x4,9,search log: graph_3x3x4_k9_s2.txt,graph search: FOUND
+3x3x5,10,search log: graph_3x3x5_k10_s1.txt,graph search: FOUND
+3x3x5,11,search log: graph_3x3x5_k11_s1.txt,graph search: FOUND
+3x3x5,12,search log: graph_3x3x5_k12_s1.txt,graph search: no witness (inconclusive)
+3x3x5,12,search log: graph_3x3x5_k12_s11.txt,graph search: FOUND
+3x3x5,9,search log: graph_3x3x5_k9_s1.txt,graph search: FOUND
+3x4,6,search log: graph_3x4_k6_s1.txt,graph search: FOUND
+3x4,7,search log: graph_3x4_k7_s1.txt,graph search: FOUND
+3x4,8,search log: graph_3x4_k8_s1.txt,graph search: FOUND
+3x5,10,search log: graph_3x5_k10_s1.txt,graph search: FOUND
+3x5,11,search log: graph_3x5_k11_s1.txt,graph search: FOUND
+3x5,7,search log: graph_3x5_k7_s1.txt,graph search: FOUND
+3x5,8,search log: graph_3x5_k8_s1.txt,graph search: FOUND
+3x5,9,search log: graph_3x5_k9_s1.txt,graph search: FOUND
+4x4,10,search log: graph_4x4_k10_s1.txt,graph search: FOUND
+4x4,8,search log: graph_4x4_k8_s1.txt,graph search: FOUND
+4x4,9,search log: graph_4x4_k9_s1.txt,graph search: FOUND
+2x2x2x3,7,search log: sat_2x2x2x3_k7_A1.txt,alphabet SAT: no witness (inconclusive)
+2x2x2x3,8,search log: sat_2x2x2x3_k8_A1.txt,alphabet SAT: FOUND
+2x2x2x3,9,search log: sat_2x2x2x3_k9_A1.txt,alphabet SAT: no witness (inconclusive)
+2x2x4,6,search log: sat_2x2x4_k6_A1.txt,alphabet SAT: FOUND
+2x3x3,6,search log: sat_2x3x3_k6_A1.txt,alphabet SAT: FOUND
+2x3x3,7,search log: sat_2x3x3_k7_A1.txt,alphabet SAT: no witness (inconclusive)
+2x3x3,8,search log: sat_2x3x3_k8_A1.txt,alphabet SAT: FOUND
+2x3x4,10,search log: sat_2x3x4_k10_A1.txt,alphabet SAT: no witness (inconclusive)
+2x3x4,9,search log: sat_2x3x4_k9_A1.txt,alphabet SAT: no witness (inconclusive)
+3x3,5,search log: sat_3x3_k5_A1.txt,alphabet SAT: FOUND
+3x3x3,10,search log: sat_3x3x3_k10_A1.txt,alphabet SAT: no witness (inconclusive)
+3x3x3,12,search log: sat_3x3x3_k12_A1.txt,alphabet SAT: no witness (inconclusive)
+3x3x3,13,search log: sat_3x3x3_k13_A1.txt,alphabet SAT: no witness (inconclusive)
+3x3x3,7,search log: sat_3x3x3_k7_A1.txt,alphabet SAT: no witness (inconclusive)
+3x3x3,8,search log: sat_3x3x3_k8_A1.txt,alphabet SAT: no witness (inconclusive)
+3x3x3,9,search log: sat_3x3x3_k9_A1.txt,alphabet SAT: no witness (inconclusive)
+3x3x3,7,search log: portfolio_log.txt,"symmetric alphabet SAT portfolio: {'UNSAT': 15, 'TIMEOUT': 1, 'FOUND': 1} seed 300"
+3x3x3,13,search log: portfolio_log.txt,"symmetric alphabet SAT portfolio: {'FOUND': 2, 'TIMEOUT': 1} seed 101"
+2x3x3,7,search log: portfolio_log.txt,"symmetric alphabet SAT portfolio: {'UNSAT': 39, 'TIMEOUT': 5} seed None"
+3x3x3,8,search log: portfolio_log.txt,"symmetric alphabet SAT portfolio: {'UNSAT': 31, 'TIMEOUT': 12, 'FOUND': 1} seed 486"
+3x3x3,9,search log: portfolio_log.txt,"symmetric alphabet SAT portfolio: {'UNSAT': 16, 'TIMEOUT': 2, 'FOUND': 1} seed 303"
+3x3x3,10,search log: portfolio_log.txt,"symmetric alphabet SAT portfolio: {'UNSAT': 18, 'FOUND': 1, 'TIMEOUT': 1} seed 318"
+3x3x3,12,search log: portfolio_log.txt,"symmetric alphabet SAT portfolio: {'UNSAT': 6, 'TIMEOUT': 4, 'FOUND': 1} seed 235"
+2x2x2x3,7,search log: portfolio_log.txt,"symmetric alphabet SAT portfolio: {'UNSAT': 38, 'TIMEOUT': 4} seed None"
+2x2x2x3,9,search log: portfolio_log.txt,"symmetric alphabet SAT portfolio: {'UNSAT': 35, 'TIMEOUT': 6} seed None"
+2x3x4,9,search log: portfolio_log.txt,"symmetric alphabet SAT portfolio: {'UNSAT': 31, 'TIMEOUT': 11} seed None"
+2x3x4,10,search log: portfolio_log.txt,"symmetric alphabet SAT portfolio: {'UNSAT': 32, 'TIMEOUT': 10} seed None"
+2x3x4,11,search log: portfolio_log.txt,"symmetric alphabet SAT portfolio: {'UNSAT': 10, 'TIMEOUT': 3, 'FOUND': 1} seed 253"
+2x2x6,9,search log: portfolio_log.txt,"symmetric alphabet SAT portfolio: {'UNSAT': 11, 'TIMEOUT': 2, 'FOUND': 1} seed 241 FALSE POSITIVE rejected by verifier"
+2x2x4,7,search log: portfolio_log.txt,"symmetric alphabet SAT portfolio: {'UNSAT': 37, 'TIMEOUT': 6} seed None"
+2x2x6,9,search log: portfolio_log.txt,"symmetric alphabet SAT portfolio: {'UNSAT': 18, 'TIMEOUT': 2} seed None"
+2x2x2x3,9,search log: portfolio_log.txt,"symmetric alphabet SAT portfolio: {'UNSAT': 17, 'TIMEOUT': 3} seed None"
+2x3x4,9,search log: portfolio_log.txt,"symmetric alphabet SAT portfolio: {'UNSAT': 16, 'TIMEOUT': 4} seed None"
+2x3x4,10,search log: portfolio_log.txt,"symmetric alphabet SAT portfolio: {'UNSAT': 14, 'TIMEOUT': 6} seed None"
+2x3x3,7,search log: portfolio_log.txt,"symmetric alphabet SAT portfolio: {'UNSAT': 18, 'TIMEOUT': 1} seed None"
+3x3x4,9,search log: portfolio_log.txt,"symmetric alphabet SAT portfolio: {'UNSAT': 15, 'TIMEOUT': 4} seed None"
+3x3x4,10,search log: portfolio_log.txt,"symmetric alphabet SAT portfolio: {'UNSAT': 13, 'TIMEOUT': 6} seed None"
+3x3x4,11,search log: portfolio_log.txt,"symmetric alphabet SAT portfolio: {'UNSAT': 14, 'TIMEOUT': 5} seed None"
+2x2x3x3,9,search log: portfolio_log.txt,"symmetric alphabet SAT portfolio: {'UNSAT': 16, 'TIMEOUT': 3} seed None"
+2x2x3x3,10,search log: portfolio_log.txt,"symmetric alphabet SAT portfolio: {'UNSAT': 16, 'TIMEOUT': 3} seed None"
+2x2x3x3,11,search log: portfolio_log.txt,"symmetric alphabet SAT portfolio: {'UNSAT': 14, 'TIMEOUT': 5} seed None"
+2x3x3x3,11,search log: portfolio_log.txt,"symmetric alphabet SAT portfolio: {'UNSAT': 18, 'TIMEOUT': 9} seed None"
+2x3x3x3,13,search log: portfolio_log.txt,"symmetric alphabet SAT portfolio: {'UNSAT': 20, 'TIMEOUT': 7} seed None"
